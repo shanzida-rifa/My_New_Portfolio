@@ -105,6 +105,10 @@ main {
   /* margin-right: 30px;
   margin-left: 30px; */
 }
+main section {
+  margin-bottom: 130px;
+  margin-top: 130px;
+}
 .about-me-section {
   border-radius: 10px;
   padding: 130px 150px;
@@ -135,10 +139,11 @@ main {
   padding: 0px; */
 }
 .section-title {
-  color: rgb(24, 24, 24);
+  color: rgb(24, 24, 24, 1);
   font-size: 35px;
   font-weight: 700;
   text-align: center;
+  margin-bottom: 50px;
 }
 .section-description {
   color: rgb(117, 117, 117);
@@ -168,4 +173,99 @@ main {
   line-height: 30px;
   letter-spacing: 0%;
   text-align: center;
+}
+/* cards */
+.cards {
+  margin: 50px auto;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
+.card {
+  /* border: 1px solid white; */
+  box-shadow: 0px 6px 50px 0px rgba(0, 0, 0, 0.06);
+  padding: 30px;
+  border-radius: 5px;
+}
+.card-description {
+}
+
+/* summary section */
+
+.resume-detail {
+  display: flex;
+  gap: 24px;
+  /* flex-wrap: wrap; */
+}
+.edu-head {
+  margin-bottom: 50px;
+  color: rgba(71, 71, 71, 1);
+  font-size: 30px;
+  font-weight: 600;
+  text-align: left;
+}
+.education-title {
+  margin-bottom: 30px;
+  color: rgba(71, 71, 71, 1);
+  font-size: 25px;
+  font-weight: 600;
+
+  text-align: left;
+}
+.edu-year {
+  margin-bottom: 30px;
+  color: rgba(117, 117, 117, 1);
+
+  font-size: 20px;
+  font-weight: 400;
+
+  text-align: left;
+}
+.edu-description {
+  color: rgba(117, 117, 117, 1);
+
+  font-size: 16px;
+  font-weight: 400;
+
+  text-align: left;
+}
+.resume-btn {
+  margin-top: 30px;
+  text-align: center;
+}
+
+/* footer styles */
+
+footer {
+  margin-top: 100px;
+  background: rgba(255, 248, 243, 1);
+}
+footer .footer-columns {
+  padding: 130px;
+  display: flex;
+}
+.column-name {
+  color: rgba(24, 24, 24, 1);
+
+  font-family: Open Sans;
+  font-size: 35px;
+  font-weight: 600;
+  line-height: 48px;
+  letter-spacing: 0%;
+  text-align: center;
+}
+.footer-description {
+  color: rgba(71, 71, 71, 1);
+
+  font-family: Open Sans;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 28px;
+  letter-spacing: 0%;
+  text-align: left;
+}
+footer .links {
+  margin-top: 10px;
 }
